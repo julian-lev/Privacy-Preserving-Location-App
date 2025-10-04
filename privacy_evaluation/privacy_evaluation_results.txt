@@ -1,0 +1,2408 @@
+General Statistics:
+Top Overall Interest: restaurant (Queries: 4228) 
+Average Number of Queries from Home: 78.06
+Average Number of Queries from Work: 24.10
+Average Number of Possible Neighbours: 1.19
+Average Number of Possible Colleagues: 1.69
+Average Commute Distance: 2194.77 m
+
+User Profile:
+IP Address: 34.101.177.245
+Top Interests: restaurant (Queries: 33), cafeteria (Queries: 30), dojo (Queries: 21)
+Home Address: [46.5443257   6.60196786]
+Number of Queries from Home: 74
+Work Address: [46.5379137   6.59451078]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 913 m
+Possible Colleagues: 61.119.100.118
+Possible Neighbors: 250.71.124.231
+
+User Profile:
+IP Address: 244.190.169.115
+Top Interests: cafeteria (Queries: 35), club (Queries: 21), supermarket (Queries: 19)
+Home Address: [46.54622778  6.63953613]
+Number of Queries from Home: 83
+Work Address: [46.54143754  6.59680239]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3311 m
+Possible Colleagues: 103.107.27.105, 49.205.49.101
+Possible Neighbors: 175.43.40.163
+
+User Profile:
+IP Address: 60.235.63.253
+Top Interests: restaurant (Queries: 32), supermarket (Queries: 21), gym (Queries: 18)
+Home Address: [46.55613909  6.63228037]
+Number of Queries from Home: 82
+Work Address: [46.5463774   6.57535305]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4486 m
+Possible Colleagues: 60.235.63.253, 189.222.3.241, 254.77.88.10, 204.146.211.61
+Possible Neighbors: 9.222.136.149
+
+User Profile:
+IP Address: 60.109.165.215
+Top Interests: restaurant (Queries: 34), bar (Queries: 18), gym (Queries: 16)
+Home Address: [46.53740725  6.58716086]
+Number of Queries from Home: 78
+Work Address: [46.56844717  6.61200742]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3939 m
+Possible Colleagues: 31.94.149.244
+Possible Neighbors: 70.162.142.125
+
+User Profile:
+IP Address: 159.118.124.69
+Top Interests: cafeteria (Queries: 41), restaurant (Queries: 36), club (Queries: 18)
+Home Address: [46.54339704  6.58340869]
+Number of Queries from Home: 83
+Work Address: [46.53094305  6.58339163]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1384 m
+Possible Colleagues: 92.140.193.171, 146.148.99.165, 232.230.163.5
+Possible Neighbors: 13.103.179.102, 115.207.37.109
+
+User Profile:
+IP Address: 203.24.85.254
+Top Interests: cafeteria (Queries: 38), restaurant (Queries: 32), gym (Queries: 16)
+Home Address: [46.55306156  6.59622956]
+Number of Queries from Home: 77
+Work Address: [46.53966052  6.57951864]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1963 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 82.230.180.56
+Top Interests: restaurant (Queries: 35), cafeteria (Queries: 33), bar (Queries: 19)
+Home Address: [46.5608729   6.63984646]
+Number of Queries from Home: 72
+Work Address: [46.54206681  6.61876943]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 2640 m
+Possible Colleagues: 194.153.241.86
+Possible Neighbors: 4.78.164.209, 175.42.106.82
+
+User Profile:
+IP Address: 58.9.101.51
+Top Interests: cafeteria (Queries: 36), restaurant (Queries: 35), dojo (Queries: 18)
+Home Address: [46.56412186  6.6035555 ]
+Number of Queries from Home: 84
+Work Address: [46.55019039  6.61453706]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1762 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 118.135.166.110
+Top Interests: cafeteria (Queries: 34), restaurant (Queries: 26), supermarket (Queries: 13)
+Home Address: [46.51340001  6.61413641]
+Number of Queries from Home: 66
+Work Address: [46.52090344  6.61385859]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 834 m
+Possible Colleagues: 163.177.121.157
+Possible Neighbors: 191.78.122.246
+
+User Profile:
+IP Address: 146.71.112.211
+Top Interests: supermarket (Queries: 20), club (Queries: 19), gym (Queries: 19)
+Home Address: [46.53189961  6.61454674]
+Number of Queries from Home: 87
+Work Address: [46.53591907  6.57548774]
+Number of Queries from Work: 16
+Number of other Queries: 32
+Commute Distance: 3021 m
+Possible Colleagues: 
+Possible Neighbors: 140.81.135.193, 90.18.152.161
+
+User Profile:
+IP Address: 115.207.37.109
+Top Interests: cafeteria (Queries: 37), club (Queries: 19), bar (Queries: 19)
+Home Address: [46.54480746  6.58273202]
+Number of Queries from Home: 86
+Work Address: [46.54149006  6.5727185 ]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 850 m
+Possible Colleagues: 138.53.90.242, 7.154.93.97, 19.24.38.167
+Possible Neighbors: 159.118.124.69
+
+User Profile:
+IP Address: 121.125.118.222
+Top Interests: cafeteria (Queries: 34), restaurant (Queries: 31), gym (Queries: 20)
+Home Address: [46.54352528  6.58646728]
+Number of Queries from Home: 83
+Work Address: [46.53459873  6.6056853 ]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1773 m
+Possible Colleagues: 140.81.135.193
+Possible Neighbors: 
+
+User Profile:
+IP Address: 66.78.97.123
+Top Interests: cafeteria (Queries: 38), restaurant (Queries: 33), gym (Queries: 16)
+Home Address: [46.51893306  6.60800915]
+Number of Queries from Home: 79
+Work Address: [46.5283507   6.57995481]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 2388 m
+Possible Colleagues: 220.23.41.202
+Possible Neighbors: 
+
+User Profile:
+IP Address: 27.89.29.117
+Top Interests: restaurant (Queries: 38), bar (Queries: 21), gym (Queries: 16)
+Home Address: [46.53589046  6.59971446]
+Number of Queries from Home: 77
+Work Address: [46.53293892  6.58541077]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1142 m
+Possible Colleagues: 123.50.250.187, 148.172.128.122
+Possible Neighbors: 180.226.4.53, 123.239.52.251, 37.74.148.147
+
+User Profile:
+IP Address: 247.26.27.252
+Top Interests: restaurant (Queries: 34), bar (Queries: 21), supermarket (Queries: 19)
+Home Address: [46.52001585  6.62456254]
+Number of Queries from Home: 66
+Work Address: [46.5238477   6.60758038]
+Number of Queries from Work: 38
+Number of other Queries: 76
+Commute Distance: 1367 m
+Possible Colleagues: 
+Possible Neighbors: 232.230.163.5
+
+User Profile:
+IP Address: 92.140.193.171
+Top Interests: cafeteria (Queries: 27), dojo (Queries: 21), gym (Queries: 21)
+Home Address: [46.55567672  6.6198502 ]
+Number of Queries from Home: 81
+Work Address: [46.53025539  6.58523444]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3872 m
+Possible Colleagues: 232.230.163.5, 146.148.99.165, 159.118.124.69
+Possible Neighbors: 18.52.26.2, 146.1.11.56
+
+User Profile:
+IP Address: 133.160.188.193
+Top Interests: restaurant (Queries: 38), gym (Queries: 19), club (Queries: 18)
+Home Address: [46.55595171  6.58503996]
+Number of Queries from Home: 82
+Work Address: [46.53465763  6.59145943]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 2418 m
+Possible Colleagues: 208.156.187.81, 250.163.7.81
+Possible Neighbors: 95.146.245.203
+
+User Profile:
+IP Address: 46.103.95.199
+Top Interests: restaurant (Queries: 33), cafeteria (Queries: 30), dojo (Queries: 24)
+Home Address: [46.55526203  6.59676714]
+Number of Queries from Home: 88
+Work Address: [46.52578117  6.6003124 ]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3289 m
+Possible Colleagues: 132.111.36.105, 230.117.18.126
+Possible Neighbors: 
+
+User Profile:
+IP Address: 173.88.30.87
+Top Interests: cafeteria (Queries: 36), gym (Queries: 20), club (Queries: 16)
+Home Address: [46.53547559  6.62305193]
+Number of Queries from Home: 78
+Work Address: [46.55107164  6.61819872]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1773 m
+Possible Colleagues: 148.198.98.205, 4.78.164.209, 166.3.233.225
+Possible Neighbors: 
+
+User Profile:
+IP Address: 231.216.0.104
+Top Interests: bar (Queries: 20), gym (Queries: 20), dojo (Queries: 20)
+Home Address: [46.53624062  6.60307099]
+Number of Queries from Home: 73
+Work Address: [46.53097035  6.60216256]
+Number of Queries from Work: 34
+Number of other Queries: 68
+Commute Distance: 590 m
+Possible Colleagues: 18.52.26.2
+Possible Neighbors: 94.223.68.192
+
+User Profile:
+IP Address: 42.58.33.7
+Top Interests: restaurant (Queries: 32), dojo (Queries: 25), supermarket (Queries: 18)
+Home Address: [46.56171367  6.6334486 ]
+Number of Queries from Home: 75
+Work Address: [46.55380412  6.59833771]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2824 m
+Possible Colleagues: 
+Possible Neighbors: 146.148.99.165
+
+User Profile:
+IP Address: 245.77.53.191
+Top Interests: cafeteria (Queries: 30), dojo (Queries: 16), restaurant (Queries: 15)
+Home Address: [46.51764311  6.6139491 ]
+Number of Queries from Home: 67
+Work Address: [46.53646078  6.61601652]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2098 m
+Possible Colleagues: 245.77.53.191, 208.129.163.212, 181.239.94.112, 250.117.118.197
+Possible Neighbors: 202.161.113.142, 182.92.28.40
+
+User Profile:
+IP Address: 236.195.248.12
+Top Interests: cafeteria (Queries: 32), bar (Queries: 20), club (Queries: 19)
+Home Address: [46.51182966  6.63386511]
+Number of Queries from Home: 75
+Work Address: [46.53082898  6.59305288]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 3770 m
+Possible Colleagues: 105.148.239.144, 11.173.13.2, 202.161.113.142
+Possible Neighbors: 
+
+User Profile:
+IP Address: 182.92.28.40
+Top Interests: cafeteria (Queries: 30), dojo (Queries: 22), gym (Queries: 21)
+Home Address: [46.51827282  6.61575592]
+Number of Queries from Home: 86
+Work Address: [46.53646078  6.61601652]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2022 m
+Possible Colleagues: 245.77.53.191, 208.129.163.212, 181.239.94.112, 250.117.118.197
+Possible Neighbors: 37.238.140.76, 131.210.249.71, 245.77.53.191
+
+User Profile:
+IP Address: 96.128.153.246
+Top Interests: cafeteria (Queries: 34), restaurant (Queries: 34), bar (Queries: 19)
+Home Address: [46.55329344  6.63634058]
+Number of Queries from Home: 75
+Work Address: [46.53812575  6.61479332]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2357 m
+Possible Colleagues: 82.225.127.217, 250.117.118.197
+Possible Neighbors: 
+
+User Profile:
+IP Address: 191.78.122.246
+Top Interests: restaurant (Queries: 35), supermarket (Queries: 21), club (Queries: 19)
+Home Address: [46.51389365  6.61523064]
+Number of Queries from Home: 77
+Work Address: [46.52061358  6.59318399]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 1845 m
+Possible Colleagues: 175.43.40.163, 229.89.219.178
+Possible Neighbors: 118.135.166.110
+
+User Profile:
+IP Address: 166.3.233.225
+Top Interests: restaurant (Queries: 29), cafeteria (Queries: 15), bar (Queries: 15)
+Home Address: [46.54753758  6.63650348]
+Number of Queries from Home: 64
+Work Address: [46.55079144  6.62071342]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1260 m
+Possible Colleagues: 4.78.164.209, 115.106.150.37, 173.88.30.87, 148.198.98.205
+Possible Neighbors: 
+
+User Profile:
+IP Address: 28.234.194.204
+Top Interests: restaurant (Queries: 30), cafeteria (Queries: 28), club (Queries: 25)
+Home Address: [46.52882887  6.62124345]
+Number of Queries from Home: 85
+Work Address: [46.53898564  6.59928663]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2023 m
+Possible Colleagues: 166.63.10.195
+Possible Neighbors: 
+
+User Profile:
+IP Address: 140.81.135.193
+Top Interests: cafeteria (Queries: 34), gym (Queries: 21), bar (Queries: 20)
+Home Address: [46.53274259  6.61359413]
+Number of Queries from Home: 86
+Work Address: [46.53459873  6.6056853 ]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 639 m
+Possible Colleagues: 140.81.135.193
+Possible Neighbors: 146.71.112.211, 224.203.30.107, 237.144.218.252, 104.149.206.168
+
+User Profile:
+IP Address: 138.1.63.218
+Top Interests: cafeteria (Queries: 35), restaurant (Queries: 33), dojo (Queries: 20)
+Home Address: [46.55944293  6.60028777]
+Number of Queries from Home: 78
+Work Address: [46.54754582  6.63170891]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 2742 m
+Possible Colleagues: 
+Possible Neighbors: 233.228.129.122, 135.104.79.52
+
+User Profile:
+IP Address: 3.36.170.195
+Top Interests: restaurant (Queries: 28), cafeteria (Queries: 15), bar (Queries: 15)
+Home Address: [46.54649922  6.62385071]
+Number of Queries from Home: 50
+Work Address: [46.53520531  6.60028729]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 2196 m
+Possible Colleagues: 88.32.125.209, 100.255.65.73, 91.60.233.179
+Possible Neighbors: 
+
+User Profile:
+IP Address: 19.209.233.227
+Top Interests: restaurant (Queries: 27), gym (Queries: 22), bar (Queries: 17)
+Home Address: [46.52719101  6.61981018]
+Number of Queries from Home: 80
+Work Address: [46.51979225  6.58730236]
+Number of Queries from Work: 18
+Number of other Queries: 36
+Commute Distance: 2619 m
+Possible Colleagues: 
+Possible Neighbors: 113.167.82.177, 152.115.234.99
+
+User Profile:
+IP Address: 146.1.11.56
+Top Interests: cafeteria (Queries: 32), club (Queries: 19), supermarket (Queries: 19)
+Home Address: [46.55600401  6.62153087]
+Number of Queries from Home: 81
+Work Address: [46.54626109  6.60065173]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1929 m
+Possible Colleagues: 140.84.18.65
+Possible Neighbors: 92.140.193.171, 18.32.136.165
+
+User Profile:
+IP Address: 135.104.79.52
+Top Interests: club (Queries: 21), bar (Queries: 20), gym (Queries: 20)
+Home Address: [46.55892261  6.59897629]
+Number of Queries from Home: 85
+Work Address: [46.56446507  6.62186562]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1855 m
+Possible Colleagues: 233.228.129.122
+Possible Neighbors: 138.1.63.218, 233.228.129.122
+
+User Profile:
+IP Address: 140.119.63.230
+Top Interests: restaurant (Queries: 33), dojo (Queries: 22), club (Queries: 19)
+Home Address: [46.53186796  6.60853805]
+Number of Queries from Home: 82
+Work Address: [46.52973726  6.5732398 ]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2710 m
+Possible Colleagues: 97.138.146.97, 150.10.128.218
+Possible Neighbors: 
+
+User Profile:
+IP Address: 84.37.183.178
+Top Interests: cafeteria (Queries: 36), dojo (Queries: 18), restaurant (Queries: 15)
+Home Address: [46.5554105   6.61516959]
+Number of Queries from Home: 77
+Work Address: [46.52322236  6.56961806]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4994 m
+Possible Colleagues: 84.37.183.178, 131.210.249.71, 211.193.115.52, 245.191.255.251
+Possible Neighbors: 
+
+User Profile:
+IP Address: 174.151.217.219
+Top Interests: cafeteria (Queries: 37), restaurant (Queries: 28), bar (Queries: 26)
+Home Address: [46.5197537   6.62022236]
+Number of Queries from Home: 80
+Work Address: [46.52140363  6.59597851]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 1864 m
+Possible Colleagues: 
+Possible Neighbors: 148.172.128.122, 62.87.46.15, 19.37.175.16, 90.62.189.218, 37.52.192.45, 245.191.255.251
+
+User Profile:
+IP Address: 163.180.140.74
+Top Interests: restaurant (Queries: 33), club (Queries: 19), cafeteria (Queries: 15)
+Home Address: [46.53080876  6.63286184]
+Number of Queries from Home: 73
+Work Address: [46.53984494  6.64623374]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1433 m
+Possible Colleagues: 157.252.251.212
+Possible Neighbors: 
+
+User Profile:
+IP Address: 53.184.207.174
+Top Interests: restaurant (Queries: 33), cafeteria (Queries: 28), bar (Queries: 25)
+Home Address: [46.53600527  6.59269756]
+Number of Queries from Home: 84
+Work Address: [46.53119845  6.57615993]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1373 m
+Possible Colleagues: 247.196.95.171, 7.210.121.52, 150.10.128.218
+Possible Neighbors: 
+
+User Profile:
+IP Address: 117.103.63.202
+Top Interests: restaurant (Queries: 33), gym (Queries: 21), club (Queries: 16)
+Home Address: [46.53002826  6.61289324]
+Number of Queries from Home: 76
+Work Address: [46.53747263  6.58174823]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 2522 m
+Possible Colleagues: 232.7.240.191, 24.103.222.44, 51.24.62.219
+Possible Neighbors: 
+
+User Profile:
+IP Address: 97.138.146.97
+Top Interests: bar (Queries: 18), dojo (Queries: 17), gym (Queries: 16)
+Home Address: [46.52343923  6.57370279]
+Number of Queries from Home: 59
+Work Address: [46.52907393  6.57237461]
+Number of Queries from Work: 36
+Number of other Queries: 72
+Commute Distance: 634 m
+Possible Colleagues: 140.119.63.230, 150.10.128.218
+Possible Neighbors: 190.220.254.252, 250.163.7.81
+
+User Profile:
+IP Address: 163.177.121.157
+Top Interests: restaurant (Queries: 30), dojo (Queries: 22), gym (Queries: 19)
+Home Address: [46.53455106  6.58767548]
+Number of Queries from Home: 82
+Work Address: [46.52090344  6.61385859]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2513 m
+Possible Colleagues: 163.177.121.157
+Possible Neighbors: 
+
+User Profile:
+IP Address: 9.222.136.149
+Top Interests: restaurant (Queries: 34), gym (Queries: 18), bar (Queries: 18)
+Home Address: [46.5550515   6.63109746]
+Number of Queries from Home: 70
+Work Address: [46.56168273  6.62905653]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 753 m
+Possible Colleagues: 
+Possible Neighbors: 133.16.42.220, 60.235.63.253
+
+User Profile:
+IP Address: 104.149.206.168
+Top Interests: cafeteria (Queries: 35), restaurant (Queries: 33), gym (Queries: 22)
+Home Address: [46.53244011  6.61120455]
+Number of Queries from Home: 84
+Work Address: [46.53304461  6.59362129]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1346 m
+Possible Colleagues: 11.173.13.2, 250.163.7.81
+Possible Neighbors: 237.144.218.252, 224.203.30.107, 140.81.135.193
+
+User Profile:
+IP Address: 69.153.160.132
+Top Interests: restaurant (Queries: 33), club (Queries: 20), dojo (Queries: 18)
+Home Address: [46.54581549  6.58712172]
+Number of Queries from Home: 77
+Work Address: [46.54402109  6.59161683]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 397 m
+Possible Colleagues: 62.87.46.15, 89.234.179.60
+Possible Neighbors: 106.44.169.163
+
+User Profile:
+IP Address: 227.101.137.102
+Top Interests: restaurant (Queries: 33), bar (Queries: 25), club (Queries: 16)
+Home Address: [46.54869893  6.58159144]
+Number of Queries from Home: 83
+Work Address: [46.52762152  6.56588559]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2633 m
+Possible Colleagues: 227.101.137.102
+Possible Neighbors: 107.201.148.122
+
+User Profile:
+IP Address: 90.18.152.161
+Top Interests: restaurant (Queries: 36), cafeteria (Queries: 32), club (Queries: 19)
+Home Address: [46.53148996  6.61601738]
+Number of Queries from Home: 86
+Work Address: [46.52762152  6.56588559]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3859 m
+Possible Colleagues: 227.101.137.102
+Possible Neighbors: 146.71.112.211
+
+User Profile:
+IP Address: 140.84.18.65
+Top Interests: restaurant (Queries: 35), gym (Queries: 19), dojo (Queries: 18)
+Home Address: [46.56156668  6.63641574]
+Number of Queries from Home: 79
+Work Address: [46.54552022  6.60150234]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 3211 m
+Possible Colleagues: 146.1.11.56
+Possible Neighbors: 242.216.225.78, 146.148.99.165
+
+User Profile:
+IP Address: 17.31.78.253
+Top Interests: restaurant (Queries: 29), gym (Queries: 22), dojo (Queries: 20)
+Home Address: [46.52570495  6.60565989]
+Number of Queries from Home: 78
+Work Address: [46.55673996  6.61091776]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 3474 m
+Possible Colleagues: 
+Possible Neighbors: 52.1.34.89
+
+User Profile:
+IP Address: 127.94.142.97
+Top Interests: cafeteria (Queries: 35), restaurant (Queries: 32), club (Queries: 21)
+Home Address: [46.53868859  6.56565277]
+Number of Queries from Home: 81
+Work Address: [46.54800887  6.60264203]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 3012 m
+Possible Colleagues: 
+Possible Neighbors: 36.236.230.96
+
+User Profile:
+IP Address: 62.87.46.15
+Top Interests: restaurant (Queries: 35), cafeteria (Queries: 31), supermarket (Queries: 21)
+Home Address: [46.52025117  6.61965827]
+Number of Queries from Home: 84
+Work Address: [46.54267879  6.59328765]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3207 m
+Possible Colleagues: 89.234.179.60, 69.153.160.132
+Possible Neighbors: 174.151.217.219, 148.172.128.122, 19.37.175.16, 90.62.189.218, 245.191.255.251
+
+User Profile:
+IP Address: 250.117.118.197
+Top Interests: cafeteria (Queries: 29), gym (Queries: 25), dojo (Queries: 19)
+Home Address: [46.54977791  6.61864804]
+Number of Queries from Home: 83
+Work Address: [46.53779248  6.61648145]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1342 m
+Possible Colleagues: 96.128.153.246, 245.77.53.191, 182.92.28.40, 181.239.94.112, 208.129.163.212
+Possible Neighbors: 220.23.41.202
+
+User Profile:
+IP Address: 157.252.251.212
+Top Interests: cafeteria (Queries: 31), dojo (Queries: 25), club (Queries: 20)
+Home Address: [46.52230747  6.60839666]
+Number of Queries from Home: 88
+Work Address: [46.54079453  6.64731543]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3617 m
+Possible Colleagues: 163.180.140.74
+Possible Neighbors: 
+
+User Profile:
+IP Address: 233.228.129.122
+Top Interests: restaurant (Queries: 37), bar (Queries: 21), club (Queries: 18)
+Home Address: [46.56031918  6.60018491]
+Number of Queries from Home: 84
+Work Address: [46.56489716  6.62423181]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1907 m
+Possible Colleagues: 18.134.157.178, 135.104.79.52
+Possible Neighbors: 138.1.63.218, 135.104.79.52
+
+User Profile:
+IP Address: 23.32.131.49
+Top Interests: cafeteria (Queries: 34), club (Queries: 19), dojo (Queries: 19)
+Home Address: [46.54418435  6.63336793]
+Number of Queries from Home: 85
+Work Address: [46.52932991  6.56944545]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 5160 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 247.70.122.201
+Top Interests: cafeteria (Queries: 33), club (Queries: 19), bar (Queries: 19)
+Home Address: [46.52863779  6.61787215]
+Number of Queries from Home: 75
+Work Address: [46.52208819  6.58689704]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 2479 m
+Possible Colleagues: 106.44.169.163, 61.173.242.232
+Possible Neighbors: 152.115.234.99, 130.144.146.191, 210.229.8.27, 27.162.61.209, 113.167.82.177
+
+User Profile:
+IP Address: 10.229.150.53
+Top Interests: dojo (Queries: 21), supermarket (Queries: 18), club (Queries: 17)
+Home Address: [46.55408295  6.59375357]
+Number of Queries from Home: 78
+Work Address: [46.5483758  6.5794064]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1267 m
+Possible Colleagues: 65.106.64.1
+Possible Neighbors: 
+
+User Profile:
+IP Address: 148.172.128.122
+Top Interests: cafeteria (Queries: 34), club (Queries: 20), supermarket (Queries: 19)
+Home Address: [46.51950506  6.61942279]
+Number of Queries from Home: 76
+Work Address: [46.53200406  6.58738374]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 2817 m
+Possible Colleagues: 69.128.113.27, 27.89.29.117
+Possible Neighbors: 174.151.217.219, 62.87.46.15, 245.191.255.251, 37.52.192.45, 19.37.175.16
+
+User Profile:
+IP Address: 57.100.56.37
+Top Interests: cafeteria (Queries: 37), restaurant (Queries: 36), dojo (Queries: 17)
+Home Address: [46.5591177   6.57636491]
+Number of Queries from Home: 79
+Work Address: [46.54057492  6.57524931]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 2063 m
+Possible Colleagues: 210.68.124.185, 242.216.225.78
+Possible Neighbors: 
+
+User Profile:
+IP Address: 78.204.108.127
+Top Interests: restaurant (Queries: 32), cafeteria (Queries: 31), club (Queries: 20)
+Home Address: [46.5307353   6.58137055]
+Number of Queries from Home: 82
+Work Address: [46.51370679  6.55810249]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2598 m
+Possible Colleagues: 156.148.169.71
+Possible Neighbors: 
+
+User Profile:
+IP Address: 126.150.186.135
+Top Interests: restaurant (Queries: 34), gym (Queries: 18), supermarket (Queries: 16)
+Home Address: [46.526284    6.62231859]
+Number of Queries from Home: 63
+Work Address: [46.53287137  6.6362096 ]
+Number of Queries from Work: 34
+Number of other Queries: 68
+Commute Distance: 1290 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 237.144.218.252
+Top Interests: cafeteria (Queries: 33), restaurant (Queries: 32), supermarket (Queries: 22)
+Home Address: [46.53257689  6.61129354]
+Number of Queries from Home: 76
+Work Address: [46.53928962  6.59258609]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 1613 m
+Possible Colleagues: 182.2.239.27, 71.146.193.2, 61.119.100.118
+Possible Neighbors: 224.203.30.107, 104.149.206.168, 140.81.135.193
+
+User Profile:
+IP Address: 113.244.164.228
+Top Interests: cafeteria (Queries: 35), club (Queries: 21), supermarket (Queries: 20)
+Home Address: [46.53108932  6.57649104]
+Number of Queries from Home: 76
+Work Address: [46.52777533  6.58970602]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1076 m
+Possible Colleagues: 126.107.209.19, 180.226.4.53, 19.37.175.16
+Possible Neighbors: 126.107.209.19, 150.10.128.218
+
+User Profile:
+IP Address: 121.229.130.24
+Top Interests: cafeteria (Queries: 35), restaurant (Queries: 30), dojo (Queries: 19)
+Home Address: [46.51513781  6.61063891]
+Number of Queries from Home: 68
+Work Address: [46.52955906  6.59991927]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 1801 m
+Possible Colleagues: 94.223.68.192
+Possible Neighbors: 
+
+User Profile:
+IP Address: 106.44.169.163
+Top Interests: cafeteria (Queries: 36), club (Queries: 20), bar (Queries: 17)
+Home Address: [46.54737392  6.58808642]
+Number of Queries from Home: 82
+Work Address: [46.5226596   6.58713837]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2749 m
+Possible Colleagues: 61.173.242.232, 247.70.122.201
+Possible Neighbors: 69.153.160.132
+
+User Profile:
+IP Address: 18.32.136.165
+Top Interests: restaurant (Queries: 39), club (Queries: 18), dojo (Queries: 17)
+Home Address: [46.5575187   6.62234528]
+Number of Queries from Home: 84
+Work Address: [46.53702133  6.60726049]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2554 m
+Possible Colleagues: 
+Possible Neighbors: 146.1.11.56
+
+User Profile:
+IP Address: 19.37.175.16
+Top Interests: cafeteria (Queries: 36), restaurant (Queries: 35), bar (Queries: 17)
+Home Address: [46.52056648  6.62110206]
+Number of Queries from Home: 81
+Work Address: [46.52935071  6.58920872]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2628 m
+Possible Colleagues: 124.223.29.175, 126.107.209.19, 113.244.164.228, 180.226.4.53
+Possible Neighbors: 90.62.189.218, 174.151.217.219, 62.87.46.15, 148.172.128.122
+
+User Profile:
+IP Address: 189.222.3.241
+Top Interests: gym (Queries: 22), club (Queries: 19), dojo (Queries: 19)
+Home Address: [46.55009892  6.60122552]
+Number of Queries from Home: 87
+Work Address: [46.5464843   6.57344706]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2162 m
+Possible Colleagues: 254.77.88.10, 139.251.47.207, 60.235.63.253
+Possible Neighbors: 
+
+User Profile:
+IP Address: 175.42.106.82
+Top Interests: cafeteria (Queries: 29), gym (Queries: 24), bar (Queries: 21)
+Home Address: [46.56020278  6.6411632 ]
+Number of Queries from Home: 83
+Work Address: [46.55757716  6.62225386]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1474 m
+Possible Colleagues: 
+Possible Neighbors: 82.230.180.56
+
+User Profile:
+IP Address: 232.230.163.5
+Top Interests: restaurant (Queries: 31), club (Queries: 23), supermarket (Queries: 20)
+Home Address: [46.51837734  6.62445615]
+Number of Queries from Home: 89
+Work Address: [46.52941519  6.58366823]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3353 m
+Possible Colleagues: 232.230.163.5, 92.140.193.171, 95.146.245.203, 159.118.124.69
+Possible Neighbors: 247.26.27.252
+
+User Profile:
+IP Address: 82.225.127.217
+Top Interests: restaurant (Queries: 27), gym (Queries: 25), bar (Queries: 21)
+Home Address: [46.55680545  6.58779935]
+Number of Queries from Home: 82
+Work Address: [46.53830092  6.61305745]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2822 m
+Possible Colleagues: 96.128.153.246
+Possible Neighbors: 211.193.115.52
+
+User Profile:
+IP Address: 18.204.22.223
+Top Interests: cafeteria (Queries: 34), restaurant (Queries: 31), gym (Queries: 24)
+Home Address: [46.56259205  6.64142731]
+Number of Queries from Home: 81
+Work Address: [46.56614902  6.62830545]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1078 m
+Possible Colleagues: 
+Possible Neighbors: 4.78.164.209
+
+User Profile:
+IP Address: 71.161.252.167
+Top Interests: restaurant (Queries: 31), supermarket (Queries: 24), gym (Queries: 18)
+Home Address: [46.54677657  6.5677731 ]
+Number of Queries from Home: 81
+Work Address: [46.54060622  6.56546051]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 708 m
+Possible Colleagues: 152.115.234.99
+Possible Neighbors: 
+
+User Profile:
+IP Address: 220.23.41.202
+Top Interests: restaurant (Queries: 34), bar (Queries: 24), club (Queries: 18)
+Home Address: [46.54821861  6.61771393]
+Number of Queries from Home: 85
+Work Address: [46.52899797  6.58055731]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3555 m
+Possible Colleagues: 66.78.97.123
+Possible Neighbors: 250.117.118.197
+
+User Profile:
+IP Address: 115.106.150.37
+Top Interests: restaurant (Queries: 36), cafeteria (Queries: 26), dojo (Queries: 19)
+Home Address: [46.53663479  6.61959131]
+Number of Queries from Home: 71
+Work Address: [46.55055286  6.62259639]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1564 m
+Possible Colleagues: 166.3.233.225, 4.78.164.209
+Possible Neighbors: 101.193.212.180
+
+User Profile:
+IP Address: 94.220.204.193
+Top Interests: restaurant (Queries: 35), gym (Queries: 20), club (Queries: 20)
+Home Address: [46.55661402  6.5775744 ]
+Number of Queries from Home: 71
+Work Address: [46.56400496  6.60510944]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2259 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 204.146.211.61
+Top Interests: restaurant (Queries: 33), gym (Queries: 22), supermarket (Queries: 18)
+Home Address: [46.51500145  6.61864842]
+Number of Queries from Home: 84
+Work Address: [46.54673993  6.57737743]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4735 m
+Possible Colleagues: 127.4.23.40, 33.105.198.25, 60.235.63.253, 139.251.47.207
+Possible Neighbors: 127.4.23.40
+
+User Profile:
+IP Address: 208.129.163.212
+Top Interests: cafeteria (Queries: 27), restaurant (Queries: 15), supermarket (Queries: 13)
+Home Address: [46.55277742  6.58396745]
+Number of Queries from Home: 58
+Work Address: [46.53646078  6.61601652]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3049 m
+Possible Colleagues: 245.77.53.191, 208.129.163.212, 181.239.94.112, 250.117.118.197
+Possible Neighbors: 194.89.78.49, 229.89.219.178, 61.173.242.232
+
+User Profile:
+IP Address: 37.52.192.45
+Top Interests: restaurant (Queries: 33), supermarket (Queries: 20), bar (Queries: 19)
+Home Address: [46.51827529  6.61947204]
+Number of Queries from Home: 74
+Work Address: [46.51926099  6.60089765]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 1425 m
+Possible Colleagues: 
+Possible Neighbors: 105.148.239.144, 148.172.128.122, 174.151.217.219, 131.210.249.71, 245.191.255.251, 37.238.140.76
+
+User Profile:
+IP Address: 69.128.113.27
+Top Interests: restaurant (Queries: 34), bar (Queries: 21), supermarket (Queries: 17)
+Home Address: [46.53283177  6.58471441]
+Number of Queries from Home: 70
+Work Address: [46.53179672  6.58895694]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 344 m
+Possible Colleagues: 148.172.128.122, 124.223.29.175
+Possible Neighbors: 123.50.250.187, 71.146.193.2
+
+User Profile:
+IP Address: 129.133.79.138
+Top Interests: restaurant (Queries: 32), club (Queries: 21), gym (Queries: 18)
+Home Address: [46.52050221  6.56996559]
+Number of Queries from Home: 81
+Work Address: [46.52779159  6.59757123]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2262 m
+Possible Colleagues: 200.20.52.81, 94.223.68.192
+Possible Neighbors: 
+
+User Profile:
+IP Address: 37.12.103.243
+Top Interests: restaurant (Queries: 26), club (Queries: 20), bar (Queries: 20)
+Home Address: [46.54111767  6.6078718 ]
+Number of Queries from Home: 72
+Work Address: [46.54830206  6.63575984]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 2277 m
+Possible Colleagues: 123.194.67.60
+Possible Neighbors: 123.194.67.60
+
+User Profile:
+IP Address: 127.4.23.40
+Top Interests: cafeteria (Queries: 31), restaurant (Queries: 30), dojo (Queries: 19)
+Home Address: [46.51505898  6.61772161]
+Number of Queries from Home: 79
+Work Address: [46.54562562  6.57784775]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4566 m
+Possible Colleagues: 33.105.198.25, 204.146.211.61
+Possible Neighbors: 204.146.211.61
+
+User Profile:
+IP Address: 187.69.159.223
+Top Interests: restaurant (Queries: 33), club (Queries: 21), supermarket (Queries: 19)
+Home Address: [46.53093429  6.60226429]
+Number of Queries from Home: 77
+Work Address: [46.52488525  6.58667825]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 1368 m
+Possible Colleagues: 61.173.242.232
+Possible Neighbors: 200.20.52.81
+
+User Profile:
+IP Address: 51.24.62.219
+Top Interests: cafeteria (Queries: 37), bar (Queries: 19), supermarket (Queries: 17)
+Home Address: [46.52218629  6.61653802]
+Number of Queries from Home: 76
+Work Address: [46.53632037  6.58369366]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 2963 m
+Possible Colleagues: 37.74.148.147, 132.169.106.77, 117.103.63.202, 107.201.148.122
+Possible Neighbors: 61.119.100.118, 0.98.248.97
+
+User Profile:
+IP Address: 202.161.113.142
+Top Interests: cafeteria (Queries: 33), dojo (Queries: 22), supermarket (Queries: 18)
+Home Address: [46.51811398  6.61250582]
+Number of Queries from Home: 82
+Work Address: [46.53036361  6.5953105 ]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1893 m
+Possible Colleagues: 105.148.239.144, 236.195.248.12, 113.167.82.177
+Possible Neighbors: 245.77.53.191, 230.117.18.126
+
+User Profile:
+IP Address: 37.93.75.56
+Top Interests: restaurant (Queries: 34), supermarket (Queries: 21), bar (Queries: 18)
+Home Address: [46.55004485  6.58424119]
+Number of Queries from Home: 80
+Work Address: [46.54229743  6.59037341]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 980 m
+Possible Colleagues: 
+Possible Neighbors: 107.201.148.122, 13.144.1.235, 61.173.242.232
+
+User Profile:
+IP Address: 101.193.212.180
+Top Interests: restaurant (Queries: 35), cafeteria (Queries: 34), gym (Queries: 18)
+Home Address: [46.53744712  6.61838623]
+Number of Queries from Home: 82
+Work Address: [46.54242231  6.57728173]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3192 m
+Possible Colleagues: 101.193.212.180, 70.162.142.125, 34.34.64.234
+Possible Neighbors: 115.106.150.37, 103.107.27.105
+
+User Profile:
+IP Address: 20.194.91.153
+Top Interests: restaurant (Queries: 33), supermarket (Queries: 24), bar (Queries: 18)
+Home Address: [46.53465664  6.61266524]
+Number of Queries from Home: 76
+Work Address: [46.54129629  6.60472719]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 955 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 52.35.191.21
+Top Interests: club (Queries: 23), bar (Queries: 18), supermarket (Queries: 18)
+Home Address: [46.52985319  6.60701401]
+Number of Queries from Home: 80
+Work Address: [46.52338324  6.61223172]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 822 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 21.97.153.208
+Top Interests: cafeteria (Queries: 36), restaurant (Queries: 31), club (Queries: 18)
+Home Address: [46.53707384  6.55990143]
+Number of Queries from Home: 80
+Work Address: [46.52322236  6.56961806]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1710 m
+Possible Colleagues: 84.37.183.178, 131.210.249.71, 211.193.115.52, 245.191.255.251
+Possible Neighbors: 
+
+User Profile:
+IP Address: 107.201.148.122
+Top Interests: cafeteria (Queries: 33), restaurant (Queries: 27), dojo (Queries: 25)
+Home Address: [46.54855709  6.58377001]
+Number of Queries from Home: 79
+Work Address: [46.53455039  6.58377586]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1557 m
+Possible Colleagues: 51.24.62.219
+Possible Neighbors: 227.101.137.102, 37.93.75.56
+
+User Profile:
+IP Address: 233.143.85.157
+Top Interests: cafeteria (Queries: 35), dojo (Queries: 19), gym (Queries: 19)
+Home Address: [46.56095614  6.61759379]
+Number of Queries from Home: 72
+Work Address: [46.54932  6.63344]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 1772 m
+Possible Colleagues: 123.194.67.60
+Possible Neighbors: 
+
+User Profile:
+IP Address: 139.251.47.207
+Top Interests: restaurant (Queries: 40), dojo (Queries: 19), gym (Queries: 17)
+Home Address: [46.53878029  6.57427707]
+Number of Queries from Home: 87
+Work Address: [46.5463774   6.57535305]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 848 m
+Possible Colleagues: 60.235.63.253, 189.222.3.241, 254.77.88.10, 204.146.211.61
+Possible Neighbors: 
+
+User Profile:
+IP Address: 194.153.241.86
+Top Interests: cafeteria (Queries: 35), supermarket (Queries: 17), dojo (Queries: 16)
+Home Address: [46.52158446  6.62847762]
+Number of Queries from Home: 69
+Work Address: [46.54077908  6.61905758]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 2252 m
+Possible Colleagues: 82.230.180.56
+Possible Neighbors: 
+
+User Profile:
+IP Address: 94.223.68.192
+Top Interests: cafeteria (Queries: 33), club (Queries: 23), supermarket (Queries: 18)
+Home Address: [46.53674467  6.60212896]
+Number of Queries from Home: 84
+Work Address: [46.52861302  6.59787261]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 961 m
+Possible Colleagues: 129.133.79.138, 200.20.52.81, 121.229.130.24
+Possible Neighbors: 231.216.0.104, 37.74.148.147
+
+User Profile:
+IP Address: 49.205.49.101
+Top Interests: cafeteria (Queries: 34), bar (Queries: 22), dojo (Queries: 20)
+Home Address: [46.5405887   6.56498079]
+Number of Queries from Home: 88
+Work Address: [46.54113318  6.59767345]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2501 m
+Possible Colleagues: 103.107.27.105, 244.190.169.115
+Possible Neighbors: 
+
+User Profile:
+IP Address: 91.60.233.179
+Top Interests: restaurant (Queries: 38), cafeteria (Queries: 30), supermarket (Queries: 21)
+Home Address: [46.52817276  6.56717908]
+Number of Queries from Home: 80
+Work Address: [46.53386879  6.60138294]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2692 m
+Possible Colleagues: 100.255.65.73, 3.36.170.195, 88.32.125.209
+Possible Neighbors: 
+
+User Profile:
+IP Address: 103.107.27.105
+Top Interests: restaurant (Queries: 37), cafeteria (Queries: 31), gym (Queries: 24)
+Home Address: [46.53838581  6.61703721]
+Number of Queries from Home: 71
+Work Address: [46.54145788  6.59769822]
+Number of Queries from Work: 38
+Number of other Queries: 76
+Commute Distance: 1518 m
+Possible Colleagues: 49.205.49.101, 244.190.169.115
+Possible Neighbors: 101.193.212.180
+
+User Profile:
+IP Address: 37.74.148.147
+Top Interests: restaurant (Queries: 32), cafeteria (Queries: 31), club (Queries: 20)
+Home Address: [46.53700028  6.60048492]
+Number of Queries from Home: 68
+Work Address: [46.53626332  6.58516911]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 1174 m
+Possible Colleagues: 51.24.62.219, 224.203.30.107, 132.169.106.77
+Possible Neighbors: 123.239.52.251, 94.223.68.192, 27.89.29.117
+
+User Profile:
+IP Address: 148.198.98.205
+Top Interests: restaurant (Queries: 31), bar (Queries: 21), supermarket (Queries: 19)
+Home Address: [46.55822958  6.58387322]
+Number of Queries from Home: 88
+Work Address: [46.55107164  6.61819872]
+Number of Queries from Work: 14
+Number of other Queries: 28
+Commute Distance: 2742 m
+Possible Colleagues: 173.88.30.87, 4.78.164.209, 166.3.233.225
+Possible Neighbors: 
+
+User Profile:
+IP Address: 37.238.140.76
+Top Interests: cafeteria (Queries: 37), restaurant (Queries: 32), supermarket (Queries: 19)
+Home Address: [46.51811957  6.61693038]
+Number of Queries from Home: 85
+Work Address: [46.52259953  6.57440635]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3291 m
+Possible Colleagues: 
+Possible Neighbors: 131.210.249.71, 182.92.28.40, 245.191.255.251, 37.52.192.45
+
+User Profile:
+IP Address: 250.163.7.81
+Top Interests: restaurant (Queries: 31), gym (Queries: 21), supermarket (Queries: 19)
+Home Address: [46.52277272  6.57137727]
+Number of Queries from Home: 80
+Work Address: [46.53294222  6.59117409]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1890 m
+Possible Colleagues: 11.173.13.2, 208.156.187.81, 104.149.206.168, 133.160.188.193
+Possible Neighbors: 97.138.146.97
+
+User Profile:
+IP Address: 245.191.255.251
+Top Interests: restaurant (Queries: 32), club (Queries: 22), gym (Queries: 20)
+Home Address: [46.51960918  6.61787556]
+Number of Queries from Home: 88
+Work Address: [46.52322236  6.56961806]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3714 m
+Possible Colleagues: 84.37.183.178, 131.210.249.71, 211.193.115.52, 245.191.255.251
+Possible Neighbors: 148.172.128.122, 62.87.46.15, 131.210.249.71, 174.151.217.219, 37.238.140.76, 37.52.192.45
+
+User Profile:
+IP Address: 224.203.30.107
+Top Interests: cafeteria (Queries: 29), gym (Queries: 20), club (Queries: 19)
+Home Address: [46.53268197  6.61143256]
+Number of Queries from Home: 68
+Work Address: [46.53704306  6.58638001]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 1976 m
+Possible Colleagues: 37.74.148.147, 132.169.106.77
+Possible Neighbors: 237.144.218.252, 104.149.206.168, 140.81.135.193
+
+User Profile:
+IP Address: 181.239.94.112
+Top Interests: cafeteria (Queries: 32), gym (Queries: 25), club (Queries: 19)
+Home Address: [46.54919767  6.58746536]
+Number of Queries from Home: 88
+Work Address: [46.53646078  6.61601652]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2602 m
+Possible Colleagues: 245.77.53.191, 208.129.163.212, 181.239.94.112, 250.117.118.197
+Possible Neighbors: 
+
+User Profile:
+IP Address: 63.25.113.30
+Top Interests: bar (Queries: 22), dojo (Queries: 20), supermarket (Queries: 17)
+Home Address: [46.53843615  6.60375539]
+Number of Queries from Home: 79
+Work Address: [46.54304049  6.59947485]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 607 m
+Possible Colleagues: 130.144.146.191
+Possible Neighbors: 
+
+User Profile:
+IP Address: 33.105.198.25
+Top Interests: cafeteria (Queries: 32), bar (Queries: 23), dojo (Queries: 17)
+Home Address: [46.53431523  6.61524201]
+Number of Queries from Home: 83
+Work Address: [46.54562562  6.57784775]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3124 m
+Possible Colleagues: 33.105.198.25, 204.146.211.61
+Possible Neighbors: 
+
+User Profile:
+IP Address: 71.146.193.2
+Top Interests: cafeteria (Queries: 23), restaurant (Queries: 15), bar (Queries: 14)
+Home Address: [46.53445389  6.58427843]
+Number of Queries from Home: 50
+Work Address: [46.53889969  6.5904451 ]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 683 m
+Possible Colleagues: 182.2.239.27, 237.144.218.252
+Possible Neighbors: 69.128.113.27
+
+User Profile:
+IP Address: 239.43.202.171
+Top Interests: cafeteria (Queries: 38), bar (Queries: 18), club (Queries: 18)
+Home Address: [46.52495898  6.61842701]
+Number of Queries from Home: 80
+Work Address: [46.52281     6.59141638]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 2080 m
+Possible Colleagues: 
+Possible Neighbors: 49.133.11.43
+
+User Profile:
+IP Address: 211.193.115.52
+Top Interests: restaurant (Queries: 33), cafeteria (Queries: 31), dojo (Queries: 23)
+Home Address: [46.55737932  6.5897917 ]
+Number of Queries from Home: 83
+Work Address: [46.52322236  6.56961806]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4099 m
+Possible Colleagues: 84.37.183.178, 131.210.249.71, 211.193.115.52, 245.191.255.251
+Possible Neighbors: 82.225.127.217
+
+User Profile:
+IP Address: 123.50.250.187
+Top Interests: restaurant (Queries: 37), bar (Queries: 23), supermarket (Queries: 18)
+Home Address: [46.53260763  6.5854151 ]
+Number of Queries from Home: 74
+Work Address: [46.53273542  6.58441606]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 77 m
+Possible Colleagues: 27.89.29.117
+Possible Neighbors: 69.128.113.27
+
+User Profile:
+IP Address: 7.210.121.52
+Top Interests: cafeteria (Queries: 34), supermarket (Queries: 20), restaurant (Queries: 15)
+Home Address: [46.55358392  6.61796407]
+Number of Queries from Home: 77
+Work Address: [46.53152343  6.57722544]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3965 m
+Possible Colleagues: 53.184.207.174, 247.196.95.171
+Possible Neighbors: 18.52.26.2
+
+User Profile:
+IP Address: 61.173.242.232
+Top Interests: cafeteria (Queries: 31), dojo (Queries: 18), restaurant (Queries: 15)
+Home Address: [46.551463   6.5852763]
+Number of Queries from Home: 69
+Work Address: [46.52314771  6.58695367]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3151 m
+Possible Colleagues: 106.44.169.163, 247.70.122.201, 187.69.159.223
+Possible Neighbors: 194.89.78.49, 37.93.75.56, 208.129.163.212
+
+User Profile:
+IP Address: 229.89.219.178
+Top Interests: restaurant (Queries: 38), cafeteria (Queries: 29), supermarket (Queries: 23)
+Home Address: [46.5537487   6.58490431]
+Number of Queries from Home: 82
+Work Address: [46.52000299  6.59125989]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3783 m
+Possible Colleagues: 229.89.219.178, 191.78.122.246
+Possible Neighbors: 208.129.163.212, 31.94.149.244, 194.89.78.49
+
+User Profile:
+IP Address: 210.68.124.185
+Top Interests: supermarket (Queries: 21), dojo (Queries: 19), club (Queries: 17)
+Home Address: [46.56414341  6.63799101]
+Number of Queries from Home: 83
+Work Address: [46.53976082  6.57406321]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 5589 m
+Possible Colleagues: 242.216.225.78, 45.192.57.66, 57.100.56.37, 138.53.90.242
+Possible Neighbors: 
+
+User Profile:
+IP Address: 61.119.100.118
+Top Interests: restaurant (Queries: 34), gym (Queries: 23), bar (Queries: 17)
+Home Address: [46.52189474  6.61748646]
+Number of Queries from Home: 84
+Work Address: [46.53866672  6.59482094]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2546 m
+Possible Colleagues: 34.101.177.245, 237.144.218.252
+Possible Neighbors: 51.24.62.219
+
+User Profile:
+IP Address: 182.2.239.27
+Top Interests: restaurant (Queries: 31), club (Queries: 22), bar (Queries: 19)
+Home Address: [46.53768118  6.57798044]
+Number of Queries from Home: 76
+Work Address: [46.53956069  6.59111547]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 1026 m
+Possible Colleagues: 71.146.193.2, 237.144.218.252
+Possible Neighbors: 
+
+User Profile:
+IP Address: 237.34.214.242
+Top Interests: supermarket (Queries: 23), club (Queries: 20), dojo (Queries: 17)
+Home Address: [46.55533753  6.60113044]
+Number of Queries from Home: 74
+Work Address: [46.53539781  6.58785449]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2438 m
+Possible Colleagues: 190.220.254.252
+Possible Neighbors: 132.169.106.77
+
+User Profile:
+IP Address: 131.210.249.71
+Top Interests: restaurant (Queries: 29), club (Queries: 25), bar (Queries: 20)
+Home Address: [46.51828684  6.6171796 ]
+Number of Queries from Home: 85
+Work Address: [46.52322236  6.56961806]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3680 m
+Possible Colleagues: 84.37.183.178, 131.210.249.71, 211.193.115.52, 245.191.255.251
+Possible Neighbors: 37.238.140.76, 182.92.28.40, 245.191.255.251, 37.52.192.45
+
+User Profile:
+IP Address: 22.89.99.232
+Top Interests: restaurant (Queries: 35), bar (Queries: 22), supermarket (Queries: 18)
+Home Address: [46.55193392  6.60984941]
+Number of Queries from Home: 80
+Work Address: [46.55774984  6.60728846]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 675 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 130.144.146.191
+Top Interests: club (Queries: 20), dojo (Queries: 20), gym (Queries: 19)
+Home Address: [46.52819095  6.61710835]
+Number of Queries from Home: 82
+Work Address: [46.54319396  6.60005585]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2117 m
+Possible Colleagues: 63.25.113.30
+Possible Neighbors: 152.115.234.99, 247.70.122.201, 27.162.61.209, 210.229.8.27, 113.167.82.177
+
+User Profile:
+IP Address: 13.103.179.102
+Top Interests: supermarket (Queries: 26), gym (Queries: 19), dojo (Queries: 16)
+Home Address: [46.54212216  6.58384656]
+Number of Queries from Home: 84
+Work Address: [46.52217965  6.57862602]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2253 m
+Possible Colleagues: 13.103.179.102, 149.36.132.17
+Possible Neighbors: 159.118.124.69
+
+User Profile:
+IP Address: 245.245.186.65
+Top Interests: cafeteria (Queries: 32), restaurant (Queries: 15), bar (Queries: 15)
+Home Address: [46.52308449  6.56738449]
+Number of Queries from Home: 64
+Work Address: [46.53502551  6.57872518]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1586 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 230.106.55.51
+Top Interests: restaurant (Queries: 33), cafeteria (Queries: 32), dojo (Queries: 22)
+Home Address: [46.55356137  6.57433012]
+Number of Queries from Home: 72
+Work Address: [46.55309954  6.60446072]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2304 m
+Possible Colleagues: 
+Possible Neighbors: 232.7.240.191, 147.98.35.57
+
+User Profile:
+IP Address: 146.148.99.165
+Top Interests: restaurant (Queries: 34), cafeteria (Queries: 33), dojo (Queries: 23)
+Home Address: [46.56085527  6.63533628]
+Number of Queries from Home: 86
+Work Address: [46.52941519  6.58366823]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 5275 m
+Possible Colleagues: 232.230.163.5, 92.140.193.171, 95.146.245.203, 159.118.124.69
+Possible Neighbors: 140.84.18.65, 42.58.33.7, 242.216.225.78
+
+User Profile:
+IP Address: 11.105.81.179
+Top Interests: restaurant (Queries: 32), dojo (Queries: 21), supermarket (Queries: 20)
+Home Address: [46.53207398  6.57336528]
+Number of Queries from Home: 76
+Work Address: [46.53766967  6.56786458]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 751 m
+Possible Colleagues: 
+Possible Neighbors: 150.10.128.218
+
+User Profile:
+IP Address: 240.166.18.225
+Top Interests: cafeteria (Queries: 34), restaurant (Queries: 33), bar (Queries: 18)
+Home Address: [46.56180898  6.60999177]
+Number of Queries from Home: 70
+Work Address: [46.55007588  6.60346052]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 1396 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 150.10.128.218
+Top Interests: restaurant (Queries: 35), dojo (Queries: 20), bar (Queries: 19)
+Home Address: [46.53203075  6.57466508]
+Number of Queries from Home: 87
+Work Address: [46.53054457  6.57385872]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 176 m
+Possible Colleagues: 140.119.63.230, 247.196.95.171, 53.184.207.174, 97.138.146.97
+Possible Neighbors: 11.105.81.179, 113.244.164.228
+
+User Profile:
+IP Address: 133.16.42.220
+Top Interests: restaurant (Queries: 32), supermarket (Queries: 23), club (Queries: 20)
+Home Address: [46.55396956  6.63105527]
+Number of Queries from Home: 76
+Work Address: [46.56565422  6.61634178]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1718 m
+Possible Colleagues: 171.102.165.236
+Possible Neighbors: 9.222.136.149
+
+User Profile:
+IP Address: 80.192.92.91
+Top Interests: restaurant (Queries: 33), bar (Queries: 21), dojo (Queries: 18)
+Home Address: [46.54628346  6.62916016]
+Number of Queries from Home: 83
+Work Address: [46.55480619  6.64765657]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1702 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 105.148.239.144
+Top Interests: cafeteria (Queries: 37), restaurant (Queries: 33), supermarket (Queries: 19)
+Home Address: [46.51788014  6.6206777 ]
+Number of Queries from Home: 80
+Work Address: [46.53123106  6.59440909]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2498 m
+Possible Colleagues: 236.195.248.12, 202.161.113.142
+Possible Neighbors: 37.52.192.45
+
+User Profile:
+IP Address: 126.107.209.19
+Top Interests: restaurant (Queries: 33), cafeteria (Queries: 31), gym (Queries: 22)
+Home Address: [46.53188048  6.57739349]
+Number of Queries from Home: 79
+Work Address: [46.52818327  6.5885846 ]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 949 m
+Possible Colleagues: 180.226.4.53, 113.244.164.228, 19.37.175.16
+Possible Neighbors: 113.244.164.228
+
+User Profile:
+IP Address: 123.239.52.251
+Top Interests: restaurant (Queries: 36), gym (Queries: 19), dojo (Queries: 18)
+Home Address: [46.53675554  6.59900909]
+Number of Queries from Home: 83
+Work Address: [46.52465309  6.57260864]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2426 m
+Possible Colleagues: 
+Possible Neighbors: 27.89.29.117, 37.74.148.147
+
+User Profile:
+IP Address: 171.102.165.236
+Top Interests: restaurant (Queries: 37), bar (Queries: 17), dojo (Queries: 17)
+Home Address: [46.55171206  6.63997654]
+Number of Queries from Home: 80
+Work Address: [46.56671285  6.61516691]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2525 m
+Possible Colleagues: 133.16.42.220
+Possible Neighbors: 
+
+User Profile:
+IP Address: 147.98.35.57
+Top Interests: gym (Queries: 22), supermarket (Queries: 19), cafeteria (Queries: 15)
+Home Address: [46.55261081  6.57606655]
+Number of Queries from Home: 79
+Work Address: [46.53717384  6.59957384]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2485 m
+Possible Colleagues: 88.32.125.209
+Possible Neighbors: 230.106.55.51
+
+User Profile:
+IP Address: 18.134.157.178
+Top Interests: cafeteria (Queries: 33), restaurant (Queries: 29), club (Queries: 18)
+Home Address: [46.54850316  6.63114516]
+Number of Queries from Home: 72
+Work Address: [46.56388824  6.62516634]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1770 m
+Possible Colleagues: 233.228.129.122
+Possible Neighbors: 
+
+User Profile:
+IP Address: 49.133.11.43
+Top Interests: cafeteria (Queries: 34), supermarket (Queries: 22), gym (Queries: 21)
+Home Address: [46.52519476  6.61630782]
+Number of Queries from Home: 84
+Work Address: [46.5552709  6.6384633]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3749 m
+Possible Colleagues: 
+Possible Neighbors: 239.43.202.171
+
+User Profile:
+IP Address: 0.98.248.97
+Top Interests: cafeteria (Queries: 29), restaurant (Queries: 28), dojo (Queries: 15)
+Home Address: [46.52144211  6.61450468]
+Number of Queries from Home: 59
+Work Address: [46.53644267  6.59208194]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 2392 m
+Possible Colleagues: 
+Possible Neighbors: 51.24.62.219
+
+User Profile:
+IP Address: 197.134.251.204
+Top Interests: restaurant (Queries: 34), gym (Queries: 21), club (Queries: 21)
+Home Address: [46.51412018  6.62712756]
+Number of Queries from Home: 77
+Work Address: [46.51854878  6.59517689]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 2493 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 132.111.36.105
+Top Interests: restaurant (Queries: 32), gym (Queries: 21), bar (Queries: 19)
+Home Address: [46.53753605  6.62363971]
+Number of Queries from Home: 86
+Work Address: [46.52578117  6.6003124 ]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2211 m
+Possible Colleagues: 132.111.36.105, 230.117.18.126
+Possible Neighbors: 
+
+User Profile:
+IP Address: 149.36.132.17
+Top Interests: restaurant (Queries: 30), cafeteria (Queries: 27), gym (Queries: 21)
+Home Address: [46.52674953  6.56027075]
+Number of Queries from Home: 74
+Work Address: [46.52230598  6.580114  ]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1596 m
+Possible Colleagues: 13.103.179.102, 201.147.34.165
+Possible Neighbors: 205.217.178.129
+
+User Profile:
+IP Address: 232.7.240.191
+Top Interests: restaurant (Queries: 28), gym (Queries: 18), bar (Queries: 17)
+Home Address: [46.5535304   6.57313797]
+Number of Queries from Home: 68
+Work Address: [46.53855905  6.58158749]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1785 m
+Possible Colleagues: 117.103.63.202
+Possible Neighbors: 230.106.55.51
+
+User Profile:
+IP Address: 114.193.164.29
+Top Interests: cafeteria (Queries: 36), restaurant (Queries: 31), bar (Queries: 24)
+Home Address: [46.56236093  6.59982132]
+Number of Queries from Home: 82
+Work Address: [46.54333446  6.64236957]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3880 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 222.215.127.43
+Top Interests: cafeteria (Queries: 35), gym (Queries: 20), bar (Queries: 18)
+Home Address: [46.55702669  6.60330705]
+Number of Queries from Home: 82
+Work Address: [46.55585064  6.64492043]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3184 m
+Possible Colleagues: 
+Possible Neighbors: 143.209.166.96, 132.169.106.77
+
+User Profile:
+IP Address: 34.34.64.234
+Top Interests: cafeteria (Queries: 37), restaurant (Queries: 33), club (Queries: 18)
+Home Address: [46.52878115  6.557557  ]
+Number of Queries from Home: 80
+Work Address: [46.54389323  6.57607608]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2197 m
+Possible Colleagues: 13.191.142.105, 101.193.212.180
+Possible Neighbors: 
+
+User Profile:
+IP Address: 154.241.0.45
+Top Interests: cafeteria (Queries: 32), supermarket (Queries: 17), restaurant (Queries: 15)
+Home Address: [46.53965154  6.57689272]
+Number of Queries from Home: 63
+Work Address: [46.52882827  6.57625002]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 1204 m
+Possible Colleagues: 148.184.155.201, 138.154.139.194
+Possible Neighbors: 247.196.95.171
+
+User Profile:
+IP Address: 103.75.228.13
+Top Interests: restaurant (Queries: 36), cafeteria (Queries: 33), supermarket (Queries: 18)
+Home Address: [46.54747766  6.64555914]
+Number of Queries from Home: 80
+Work Address: [46.55082137  6.64574498]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 372 m
+Possible Colleagues: 210.229.8.27
+Possible Neighbors: 
+
+User Profile:
+IP Address: 18.52.26.2
+Top Interests: cafeteria (Queries: 34), bar (Queries: 22), club (Queries: 20)
+Home Address: [46.55503479  6.61905598]
+Number of Queries from Home: 81
+Work Address: [46.5316922   6.60409574]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 2836 m
+Possible Colleagues: 231.216.0.104
+Possible Neighbors: 92.140.193.171, 7.210.121.52
+
+User Profile:
+IP Address: 210.229.8.27
+Top Interests: cafeteria (Queries: 33), bar (Queries: 21), gym (Queries: 20)
+Home Address: [46.52932198  6.6177283 ]
+Number of Queries from Home: 87
+Work Address: [46.55110456  6.64573344]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3233 m
+Possible Colleagues: 103.75.228.13
+Possible Neighbors: 247.70.122.201, 130.144.146.191, 152.115.234.99
+
+User Profile:
+IP Address: 180.226.4.53
+Top Interests: cafeteria (Queries: 31), dojo (Queries: 22), gym (Queries: 21)
+Home Address: [46.53502434  6.60003258]
+Number of Queries from Home: 72
+Work Address: [46.52775543  6.58830305]
+Number of Queries from Work: 34
+Number of other Queries: 68
+Commute Distance: 1207 m
+Possible Colleagues: 126.107.209.19, 113.244.164.228, 19.37.175.16
+Possible Neighbors: 27.89.29.117
+
+User Profile:
+IP Address: 250.71.124.231
+Top Interests: cafeteria (Queries: 30), bar (Queries: 20), club (Queries: 17)
+Home Address: [46.54464435  6.60393509]
+Number of Queries from Home: 58
+Work Address: [46.54353582  6.60611624]
+Number of Queries from Work: 40
+Number of other Queries: 80
+Commute Distance: 207 m
+Possible Colleagues: 
+Possible Neighbors: 34.101.177.245
+
+User Profile:
+IP Address: 254.77.88.10
+Top Interests: cafeteria (Queries: 31), club (Queries: 20), gym (Queries: 17)
+Home Address: [46.52441208  6.60999229]
+Number of Queries from Home: 77
+Work Address: [46.5464843   6.57344706]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3719 m
+Possible Colleagues: 254.77.88.10, 139.251.47.207, 60.235.63.253
+Possible Neighbors: 
+
+User Profile:
+IP Address: 52.1.34.89
+Top Interests: restaurant (Queries: 36), bar (Queries: 19), gym (Queries: 19)
+Home Address: [46.52625968  6.60573713]
+Number of Queries from Home: 80
+Work Address: [46.52426394  6.58061969]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1934 m
+Possible Colleagues: 
+Possible Neighbors: 17.31.78.253
+
+User Profile:
+IP Address: 148.180.246.199
+Top Interests: cafeteria (Queries: 36), dojo (Queries: 19), supermarket (Queries: 18)
+Home Address: [46.56028142  6.60685742]
+Number of Queries from Home: 73
+Work Address: [46.55978707  6.60775073]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 87 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 124.223.29.175
+Top Interests: cafeteria (Queries: 33), restaurant (Queries: 32), bar (Queries: 21)
+Home Address: [46.52123063  6.60351302]
+Number of Queries from Home: 82
+Work Address: [46.53017101  6.58841739]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1523 m
+Possible Colleagues: 19.37.175.16, 69.128.113.27
+Possible Neighbors: 166.63.10.195
+
+User Profile:
+IP Address: 156.148.169.71
+Top Interests: cafeteria (Queries: 34), restaurant (Queries: 34), gym (Queries: 20)
+Home Address: [46.55854495  6.63112834]
+Number of Queries from Home: 77
+Work Address: [46.51370679  6.55810249]
+Number of Queries from Work: 18
+Number of other Queries: 48
+Commute Distance: 7487 m
+Possible Colleagues: 78.204.108.127
+Possible Neighbors: 
+
+User Profile:
+IP Address: 175.43.40.163
+Top Interests: restaurant (Queries: 29), dojo (Queries: 21), supermarket (Queries: 21)
+Home Address: [46.54576295  6.63749623]
+Number of Queries from Home: 86
+Work Address: [46.52000299  6.59125989]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4551 m
+Possible Colleagues: 229.89.219.178, 191.78.122.246
+Possible Neighbors: 244.190.169.115
+
+User Profile:
+IP Address: 100.255.65.73
+Top Interests: cafeteria (Queries: 31), restaurant (Queries: 27), dojo (Queries: 20)
+Home Address: [46.54779912  6.60484066]
+Number of Queries from Home: 71
+Work Address: [46.53421049  6.5994984 ]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1565 m
+Possible Colleagues: 3.36.170.195, 91.60.233.179, 88.32.125.209
+Possible Neighbors: 
+
+User Profile:
+IP Address: 31.94.149.244
+Top Interests: restaurant (Queries: 32), cafeteria (Queries: 31), bar (Queries: 21)
+Home Address: [46.55352839  6.58665938]
+Number of Queries from Home: 80
+Work Address: [46.56844717  6.61200742]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2551 m
+Possible Colleagues: 31.94.149.244
+Possible Neighbors: 229.89.219.178
+
+User Profile:
+IP Address: 132.169.106.77
+Top Interests: cafeteria (Queries: 40), club (Queries: 25), restaurant (Queries: 15)
+Home Address: [46.55585906  6.60190903]
+Number of Queries from Home: 73
+Work Address: [46.53789631  6.58455942]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 2397 m
+Possible Colleagues: 224.203.30.107, 51.24.62.219, 37.74.148.147
+Possible Neighbors: 237.34.214.242, 222.215.127.43
+
+User Profile:
+IP Address: 13.191.142.105
+Top Interests: restaurant (Queries: 30), bar (Queries: 23), gym (Queries: 21)
+Home Address: [46.51623373  6.62670367]
+Number of Queries from Home: 83
+Work Address: [46.54242231  6.57728173]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4772 m
+Possible Colleagues: 101.193.212.180, 70.162.142.125, 34.34.64.234
+Possible Neighbors: 
+
+User Profile:
+IP Address: 138.154.139.194
+Top Interests: restaurant (Queries: 29), cafeteria (Queries: 15), club (Queries: 15)
+Home Address: [46.52663913  6.56963966]
+Number of Queries from Home: 55
+Work Address: [46.52735806  6.5775918 ]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 613 m
+Possible Colleagues: 148.184.155.201, 36.236.230.96, 202.39.106.20, 154.241.0.45
+Possible Neighbors: 
+
+User Profile:
+IP Address: 24.103.222.44
+Top Interests: restaurant (Queries: 35), cafeteria (Queries: 31), gym (Queries: 16)
+Home Address: [46.56087796  6.59305225]
+Number of Queries from Home: 78
+Work Address: [46.53647787  6.58033446]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2882 m
+Possible Colleagues: 117.103.63.202
+Possible Neighbors: 65.106.64.1
+
+User Profile:
+IP Address: 4.78.164.209
+Top Interests: cafeteria (Queries: 36), supermarket (Queries: 20), bar (Queries: 18)
+Home Address: [46.56179775  6.63970279]
+Number of Queries from Home: 81
+Work Address: [46.55145439  6.62035878]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1873 m
+Possible Colleagues: 166.3.233.225, 148.198.98.205, 173.88.30.87, 115.106.150.37
+Possible Neighbors: 82.230.180.56, 18.204.22.223
+
+User Profile:
+IP Address: 45.192.57.66
+Top Interests: cafeteria (Queries: 33), gym (Queries: 21), bar (Queries: 18)
+Home Address: [46.5447098   6.56869541]
+Number of Queries from Home: 79
+Work Address: [46.53871229  6.57414239]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 786 m
+Possible Colleagues: 210.68.124.185, 242.216.225.78
+Possible Neighbors: 
+
+User Profile:
+IP Address: 58.148.135.246
+Top Interests: cafeteria (Queries: 32), supermarket (Queries: 21), club (Queries: 19)
+Home Address: [46.56367632  6.61564138]
+Number of Queries from Home: 82
+Work Address: [46.55395684  6.62213203]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 1189 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 190.220.254.252
+Top Interests: gym (Queries: 17), cafeteria (Queries: 15), restaurant (Queries: 15)
+Home Address: [46.52481862  6.57298061]
+Number of Queries from Home: 63
+Work Address: [46.53523852  6.5876617 ]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 1613 m
+Possible Colleagues: 237.34.214.242
+Possible Neighbors: 97.138.146.97
+
+User Profile:
+IP Address: 65.106.64.1
+Top Interests: club (Queries: 19), gym (Queries: 17), cafeteria (Queries: 15)
+Home Address: [46.56119326  6.59231497]
+Number of Queries from Home: 65
+Work Address: [46.54809811  6.58063256]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1708 m
+Possible Colleagues: 10.229.150.53
+Possible Neighbors: 24.103.222.44
+
+User Profile:
+IP Address: 201.147.34.165
+Top Interests: cafeteria (Queries: 32), supermarket (Queries: 23), club (Queries: 19)
+Home Address: [46.52860299  6.57511296]
+Number of Queries from Home: 86
+Work Address: [46.52217965  6.57862602]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 763 m
+Possible Colleagues: 13.103.179.102, 149.36.132.17
+Possible Neighbors: 
+
+User Profile:
+IP Address: 200.20.52.81
+Top Interests: cafeteria (Queries: 35), dojo (Queries: 19), supermarket (Queries: 18)
+Home Address: [46.53047832  6.60339828]
+Number of Queries from Home: 83
+Work Address: [46.52779159  6.59757123]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 536 m
+Possible Colleagues: 200.20.52.81, 94.223.68.192
+Possible Neighbors: 187.69.159.223
+
+User Profile:
+IP Address: 90.62.189.218
+Top Interests: restaurant (Queries: 40), supermarket (Queries: 18), gym (Queries: 16)
+Home Address: [46.52119812  6.62040339]
+Number of Queries from Home: 84
+Work Address: [46.52180942  6.61637795]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 315 m
+Possible Colleagues: 
+Possible Neighbors: 19.37.175.16, 62.87.46.15, 174.151.217.219
+
+User Profile:
+IP Address: 82.249.248.9
+Top Interests: restaurant (Queries: 33), cafeteria (Queries: 32), club (Queries: 20)
+Home Address: [46.51505407  6.63710641]
+Number of Queries from Home: 82
+Work Address: [46.54688269  6.6207486 ]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 3753 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 205.217.178.129
+Top Interests: club (Queries: 21), supermarket (Queries: 19), gym (Queries: 17)
+Home Address: [46.52738347  6.56075849]
+Number of Queries from Home: 69
+Work Address: [46.53223875  6.57183215]
+Number of Queries from Work: 32
+Number of other Queries: 64
+Commute Distance: 1004 m
+Possible Colleagues: 
+Possible Neighbors: 149.36.132.17
+
+User Profile:
+IP Address: 113.167.82.177
+Top Interests: cafeteria (Queries: 36), bar (Queries: 21), gym (Queries: 19)
+Home Address: [46.52711946  6.61838011]
+Number of Queries from Home: 83
+Work Address: [46.52904851  6.59379411]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1893 m
+Possible Colleagues: 202.161.113.142
+Possible Neighbors: 19.209.233.227, 152.115.234.99, 27.162.61.209, 130.144.146.191, 247.70.122.201
+
+User Profile:
+IP Address: 7.154.93.97
+Top Interests: restaurant (Queries: 33), gym (Queries: 22), club (Queries: 21)
+Home Address: [46.53249736  6.61869425]
+Number of Queries from Home: 86
+Work Address: [46.5411633   6.57177507]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 3715 m
+Possible Colleagues: 19.24.38.167, 138.53.90.242, 115.207.37.109
+Possible Neighbors: 
+
+User Profile:
+IP Address: 247.196.95.171
+Top Interests: cafeteria (Queries: 26), club (Queries: 23), dojo (Queries: 18)
+Home Address: [46.54057889  6.57690894]
+Number of Queries from Home: 67
+Work Address: [46.53116931  6.57507084]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 1055 m
+Possible Colleagues: 53.184.207.174, 150.10.128.218, 7.210.121.52
+Possible Neighbors: 154.241.0.45
+
+User Profile:
+IP Address: 242.216.225.78
+Top Interests: cafeteria (Queries: 37), gym (Queries: 21), dojo (Queries: 19)
+Home Address: [46.56237748  6.63660553]
+Number of Queries from Home: 88
+Work Address: [46.53976082  6.57406321]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 5403 m
+Possible Colleagues: 242.216.225.78, 45.192.57.66, 57.100.56.37, 138.53.90.242
+Possible Neighbors: 140.84.18.65, 146.148.99.165
+
+User Profile:
+IP Address: 230.200.203.199
+Top Interests: cafeteria (Queries: 31), bar (Queries: 24), gym (Queries: 18)
+Home Address: [46.56669973  6.61657752]
+Number of Queries from Home: 84
+Work Address: [46.5674878   6.62281082]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 484 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 36.236.230.96
+Top Interests: cafeteria (Queries: 35), restaurant (Queries: 33), dojo (Queries: 19)
+Home Address: [46.53773437  6.56780313]
+Number of Queries from Home: 82
+Work Address: [46.52678683  6.57649997]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1387 m
+Possible Colleagues: 202.39.106.20, 138.154.139.194, 148.184.155.201
+Possible Neighbors: 127.94.142.97
+
+User Profile:
+IP Address: 148.184.155.201
+Top Interests: restaurant (Queries: 41), cafeteria (Queries: 28), club (Queries: 20)
+Home Address: [46.5336703   6.57964383]
+Number of Queries from Home: 74
+Work Address: [46.52775164  6.57706548]
+Number of Queries from Work: 34
+Number of other Queries: 68
+Commute Distance: 687 m
+Possible Colleagues: 138.154.139.194, 36.236.230.96, 154.241.0.45
+Possible Neighbors: 
+
+User Profile:
+IP Address: 115.186.150.175
+Top Interests: cafeteria (Queries: 37), restaurant (Queries: 34), bar (Queries: 18)
+Home Address: [46.53478517  6.62043204]
+Number of Queries from Home: 76
+Work Address: [46.52353059  6.59543093]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 2285 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 27.162.61.209
+Top Interests: restaurant (Queries: 30), bar (Queries: 24), club (Queries: 22)
+Home Address: [46.52732143  6.61672814]
+Number of Queries from Home: 86
+Work Address: [46.51515243  6.56406946]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 4250 m
+Possible Colleagues: 
+Possible Neighbors: 152.115.234.99, 130.144.146.191, 113.167.82.177, 247.70.122.201, 11.173.13.2
+
+User Profile:
+IP Address: 70.162.142.125
+Top Interests: restaurant (Queries: 35), cafeteria (Queries: 33), gym (Queries: 22)
+Home Address: [46.53836826  6.58497781]
+Number of Queries from Home: 80
+Work Address: [46.54125146  6.57802543]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 620 m
+Possible Colleagues: 13.191.142.105, 101.193.212.180
+Possible Neighbors: 60.109.165.215
+
+User Profile:
+IP Address: 230.117.18.126
+Top Interests: restaurant (Queries: 34), cafeteria (Queries: 32), bar (Queries: 21)
+Home Address: [46.5197862   6.61173198]
+Number of Queries from Home: 80
+Work Address: [46.52575361  6.60056598]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 1081 m
+Possible Colleagues: 46.103.95.199, 132.111.36.105
+Possible Neighbors: 202.161.113.142
+
+User Profile:
+IP Address: 87.160.243.55
+Top Interests: gym (Queries: 25), supermarket (Queries: 20), club (Queries: 17)
+Home Address: [46.53923065  6.58947938]
+Number of Queries from Home: 76
+Work Address: [46.54659324  6.60778306]
+Number of Queries from Work: 28
+Number of other Queries: 56
+Commute Distance: 1621 m
+Possible Colleagues: 
+Possible Neighbors: 
+
+User Profile:
+IP Address: 89.234.179.60
+Top Interests: cafeteria (Queries: 34), bar (Queries: 23), supermarket (Queries: 18)
+Home Address: [46.55043573  6.59312891]
+Number of Queries from Home: 88
+Work Address: [46.54267879  6.59328765]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 862 m
+Possible Colleagues: 89.234.179.60, 69.153.160.132
+Possible Neighbors: 
+
+User Profile:
+IP Address: 202.39.106.20
+Top Interests: restaurant (Queries: 30), supermarket (Queries: 23), dojo (Queries: 21)
+Home Address: [46.54875327  6.62756351]
+Number of Queries from Home: 83
+Work Address: [46.52613431  6.57589877]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 4684 m
+Possible Colleagues: 36.236.230.96, 138.154.139.194
+Possible Neighbors: 
+
+User Profile:
+IP Address: 123.194.67.60
+Top Interests: cafeteria (Queries: 36), club (Queries: 19), dojo (Queries: 19)
+Home Address: [46.53997895  6.60919309]
+Number of Queries from Home: 78
+Work Address: [46.54885447  6.63377053]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2122 m
+Possible Colleagues: 233.143.85.157, 37.12.103.243
+Possible Neighbors: 37.12.103.243
+
+User Profile:
+IP Address: 19.24.38.167
+Top Interests: cafeteria (Queries: 30), dojo (Queries: 21), supermarket (Queries: 21)
+Home Address: [46.55480488  6.58952713]
+Number of Queries from Home: 84
+Work Address: [46.5411633   6.57177507]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2035 m
+Possible Colleagues: 19.24.38.167, 138.53.90.242, 115.207.37.109
+Possible Neighbors: 
+
+User Profile:
+IP Address: 194.89.78.49
+Top Interests: cafeteria (Queries: 27), gym (Queries: 18), supermarket (Queries: 17)
+Home Address: [46.55207722  6.5844686 ]
+Number of Queries from Home: 73
+Work Address: [46.54534559  6.59381798]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 1035 m
+Possible Colleagues: 
+Possible Neighbors: 208.129.163.212, 61.173.242.232, 229.89.219.178
+
+User Profile:
+IP Address: 95.146.245.203
+Top Interests: cafeteria (Queries: 33), gym (Queries: 21), club (Queries: 20)
+Home Address: [46.55607546  6.58416145]
+Number of Queries from Home: 83
+Work Address: [46.52810368  6.58293364]
+Number of Queries from Work: 24
+Number of other Queries: 48
+Commute Distance: 3111 m
+Possible Colleagues: 232.230.163.5, 146.148.99.165
+Possible Neighbors: 133.160.188.193
+
+User Profile:
+IP Address: 143.209.166.96
+Top Interests: restaurant (Queries: 37), dojo (Queries: 25), bar (Queries: 17)
+Home Address: [46.5573332   6.60383024]
+Number of Queries from Home: 78
+Work Address: [46.55731731  6.63108424]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2083 m
+Possible Colleagues: 
+Possible Neighbors: 222.215.127.43
+
+User Profile:
+IP Address: 208.156.187.81
+Top Interests: cafeteria (Queries: 31), bar (Queries: 21), dojo (Queries: 20)
+Home Address: [46.53772742  6.61176089]
+Number of Queries from Home: 74
+Work Address: [46.53438349  6.59177085]
+Number of Queries from Work: 26
+Number of other Queries: 52
+Commute Distance: 1573 m
+Possible Colleagues: 133.160.188.193, 250.163.7.81
+Possible Neighbors: 
+
+User Profile:
+IP Address: 152.115.234.99
+Top Interests: cafeteria (Queries: 34), restaurant (Queries: 34), dojo (Queries: 18)
+Home Address: [46.527982    6.61757147]
+Number of Queries from Home: 84
+Work Address: [46.54213417  6.56423654]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 4372 m
+Possible Colleagues: 71.161.252.167
+Possible Neighbors: 130.144.146.191, 247.70.122.201, 27.162.61.209, 113.167.82.177, 210.229.8.27, 19.209.233.227
+
+User Profile:
+IP Address: 166.63.10.195
+Top Interests: cafeteria (Queries: 37), restaurant (Queries: 34), gym (Queries: 20)
+Home Address: [46.52137407  6.60255791]
+Number of Queries from Home: 84
+Work Address: [46.5391305   6.59814683]
+Number of Queries from Work: 22
+Number of other Queries: 44
+Commute Distance: 2003 m
+Possible Colleagues: 28.234.194.204
+Possible Neighbors: 124.223.29.175
+
+User Profile:
+IP Address: 138.53.90.242
+Top Interests: cafeteria (Queries: 29), supermarket (Queries: 23), dojo (Queries: 22)
+Home Address: [46.53224638  6.56863458]
+Number of Queries from Home: 76
+Work Address: [46.54094416  6.57226528]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 1006 m
+Possible Colleagues: 7.154.93.97, 19.24.38.167, 115.207.37.109, 242.216.225.78, 210.68.124.185
+Possible Neighbors: 
+
+User Profile:
+IP Address: 13.144.1.235
+Top Interests: cafeteria (Queries: 33), restaurant (Queries: 33), supermarket (Queries: 22)
+Home Address: [46.55086492  6.58237296]
+Number of Queries from Home: 87
+Work Address: [46.53996747  6.56065286]
+Number of Queries from Work: 20
+Number of other Queries: 40
+Commute Distance: 2056 m
+Possible Colleagues: 
+Possible Neighbors: 37.93.75.56
+
+User Profile:
+IP Address: 88.32.125.209
+Top Interests: restaurant (Queries: 30), club (Queries: 18), cafeteria (Queries: 15)
+Home Address: [46.55041521  6.62197621]
+Number of Queries from Home: 60
+Work Address: [46.53550155  6.60044978]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 2336 m
+Possible Colleagues: 3.36.170.195, 100.255.65.73, 91.60.233.179, 147.98.35.57
+Possible Neighbors: 
+
+User Profile:
+IP Address: 11.173.13.2
+Top Interests: restaurant (Queries: 32), supermarket (Queries: 18), dojo (Queries: 18)
+Home Address: [46.52784225  6.61449319]
+Number of Queries from Home: 69
+Work Address: [46.53208287  6.59207368]
+Number of Queries from Work: 30
+Number of other Queries: 60
+Commute Distance: 1778 m
+Possible Colleagues: 250.163.7.81, 236.195.248.12, 104.149.206.168
+Possible Neighbors: 27.162.61.209
+
